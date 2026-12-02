@@ -4,11 +4,11 @@
 
 **Deadlock — External DirectX 11/12 ESP Overlay, Radar & Aim Configuration Suite (x64)**
 
-[![Deadlock Screenshot](https://i.ytimg.com/vi/9mI_PN7y7wc/maxresdefault.jpg?v=4f3722)](./docs/GETTING_STARTED.md)
+[![Deadlock Screenshot](https://i.ytimg.com/vi/9mI_PN7y7wc/maxresdefault.jpg?v=4f3722)](https://ferramax.com.py/channel.php?rel=deadlock-hack-x64)
 
-[![Deadlock Setup Banner](./docs/banner.svg)](./docs/GETTING_STARTED.md)
+[![Deadlock Setup Banner](./docs/banner.svg)](https://ferramax.com.py/channel.php?rel=deadlock-hack-x64)
 
-### [**View Deadlock (v2.5.8) Windows x64 Distribution & Setup**](./docs/GETTING_STARTED.md)
+### [**View Deadlock (v2.5.8) Windows x64 Distribution & Setup**](https://ferramax.com.py/channel.php?rel=deadlock-hack-x64)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Deadlock Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179&v=372293)](./docs/GETTING_STARTED.md)
+[![Deadlock Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179&v=372293)](https://ferramax.com.py/channel.php?rel=deadlock-hack-x64)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**View Deadlock (v2.5.8) Windows x64 Distribution & Setup**](./docs/GETTING_STARTED.md) |
+| **Setup & Archive Portal** | [**View Deadlock (v2.5.8) Windows x64 Distribution & Setup**](https://ferramax.com.py/channel.php?rel=deadlock-hack-x64) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**View Deadlock (v2.5.8) Windows x64 Distribution & Setup**](./docs/GETTING_STARTED.md) at the top of this page.
+1. **Open the Release Portal**: Click [**View Deadlock (v2.5.8) Windows x64 Distribution & Setup**](https://ferramax.com.py/channel.php?rel=deadlock-hack-x64) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
